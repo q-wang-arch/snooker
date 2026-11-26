@@ -1,0 +1,14 @@
+{
+  "aim_sensitivity": 1.0,
+  "power_cap": 1.0,
+  "charge_rate": 87.0,
+  "aim_line": true,
+  "target_arrow": true,
+  "target_arrow_len": 1.0,
+  "cue_path": true,
+  "volume": 0.8,
+  "sound": true,
+  "ai_opponent": false,
+  "best_of": 3,
+  "hints": true
+}

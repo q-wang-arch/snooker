@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.idea/
+build/
+dist/
+*.spec
+
+# 临时截图（_shots/ 是 README 用的正式截图，保留）
+_zoom*.png
+_app.png
+_grab.png

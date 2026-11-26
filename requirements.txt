@@ -1,0 +1,5 @@
+# 只要 Essentials：QtCore / QtGui / QtWidgets 就够，不需要完整的 PySide6（会多拉 150MB+ Addons）
+PySide6-Essentials>=6.8
+
+# 打包用（开发期需要，非运行时依赖）
+#   python -m pip install pyinstaller
